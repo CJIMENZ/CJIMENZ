@@ -14,10 +14,10 @@ AI is also what I tinker with for fun. Erik Nelson asked me to coffee because he
 
 ## Video series
 
-- [Mateo’s Bedtime Stories](https://cjimenz.github.io/bedtime-story-studio/)
-- [Little Lessons](https://cjimenz.github.io/little-lessons-studio/)
-- [AI Future](https://cjimenz.github.io/ai-future/)
-- [AI Coffee Shop course](https://www.aicoffeeshop.dev/learn)
+- **Mateo’s Bedtime Stories** · [Project](https://github.com/CJIMENZ/bedtime-story-studio) · [Watch site](https://cjimenz.github.io/bedtime-story-studio/) · [YouTube](https://www.youtube.com/playlist?list=PLHd-1FKKZ91M)
+- **Little Lessons** · [Project](https://github.com/CJIMENZ/little-lessons-studio) · [Watch site](https://cjimenz.github.io/little-lessons-studio/)
+- **AI Future** · [Project](https://github.com/CJIMENZ/ai-future) · [Watch site](https://cjimenz.github.io/ai-future/) · [YouTube](https://www.youtube.com/playlist?list=PLHmSC3AE80jg)
+- **AI Coffee Shop** · [Project](https://github.com/CJIMENZ/ai-coffee-shop-course) · [Official course site](https://www.aicoffeeshop.dev/learn) · [YouTube · Start Here (2026 Edition)](https://www.youtube.com/playlist?list=PLN2L6NfMTYRQ)
 
 ## Selected work
 
