@@ -12,6 +12,13 @@ AI is also what I tinker with for fun. Erik Nelson asked me to coffee because he
 
 **The Agent Evolution Thesis** · My north star for building AI systems whose specialized agent lineages accumulate validated experience across short-lived executions. [Read the working thesis](https://cjimenz.github.io/CJIMENZ/agent-evolution/) · [Versioned source](docs/agent-evolution/THESIS.md)
 
+## Video series
+
+- [Mateo’s Bedtime Stories](https://cjimenz.github.io/bedtime-story-studio/)
+- [Little Lessons](https://cjimenz.github.io/little-lessons-studio/)
+- [AI Future](https://cjimenz.github.io/ai-future/)
+- [AI Coffee Shop course](https://www.aicoffeeshop.dev/learn)
+
 ## Selected work
 
 **Bedtime Story Studio** · I built a continuing fantasy series for my kids, narrated it with ElevenLabs, and turned the recordings into an audio library. [Listen to the stories and read the case study](https://cjimenz.github.io/bedtime-story-studio/)
