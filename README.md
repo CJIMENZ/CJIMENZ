@@ -19,6 +19,8 @@ AI is also what I tinker with for fun. Erik Nelson asked me to coffee because he
 - **AI Future** · [Project](https://github.com/CJIMENZ/ai-future) · [Watch site](https://cjimenz.github.io/ai-future/) · [YouTube](https://www.youtube.com/playlist?list=PLHmSC3AE80jg)
 - **AI Coffee Shop** · [Project](https://github.com/CJIMENZ/ai-coffee-shop-course) · [Official course site](https://www.aicoffeeshop.dev/learn) · [YouTube · Start Here (2026 Edition)](https://www.youtube.com/playlist?list=PLN2L6NfMTYRQ)
 
+**Latest in AI Future: Calcifer Canvas — Build Your World** · Create an app from an idea, arrange it alongside the tools you use every day, and make a world of your own. [Watch the 2:24 film](https://cjimenz.github.io/CJIMENZ/calcifer-canvas/) · [YouTube](https://www.youtube.com/shorts/h9Aj5YYGp2s) · [Read the illustrated build story](https://cjimenz.github.io/CJIMENZ/calcifer-canvas/build-story/)
+
 ## Selected work
 
 **Bedtime Story Studio** · I built a continuing fantasy series for my kids, narrated it with ElevenLabs, and turned the recordings into an audio library. [Listen to the stories and read the case study](https://cjimenz.github.io/bedtime-story-studio/)
