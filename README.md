@@ -61,8 +61,6 @@ The code for these two projects is private. The engineering notes walk through h
 
 ## At Liberty Energy
 
-I’m a **Staff Engineer – Application Support** at Liberty Energy, where I lead a development team’s technical work and serve as product owner for a logistics platform. I prototype workflows with field users, then work with QA and platform engineers through GitLab CI/CD, staging, and the production release decision. [Field pilots, QA, and releases](engineering-notes.md#liberty-energy--logistics-software)
-
 At Liberty, I’ve trained **about 500 people on Microsoft 365 Copilot** and **about 50 on Claude**, by my estimate. Our nine-session Copilot training report recorded **69% more weekly actions and 41% more weekly active users** across the measurement window. I helped shape the adoption plan and coach engineers on taking a decision from Teams into Jira and through code review. The engineer writes the acceptance criteria, checks the diff, and owns the merge.
 
 One of my favorite pilots turned a merge request into a **90-second before-and-after video**. Playwright captured the change, ElevenLabs narrated it, and Remotion rendered it. The clips took under five minutes of developer time each in the pilot, and stakeholders could leave feedback right where the change was being reviewed.
