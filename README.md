@@ -10,7 +10,7 @@ AI is also what I tinker with for fun. Erik Nelson asked me to coffee because he
 
 ## Build with my public examples
 
-[Start here with your agent](AGENTS.md) to try a skill, test a software approval rule or run a local chatbot check. The first example uses Python and fictional notes. It takes no API key or model download. [Browse the machine-readable catalog](catalog.json).
+[Try the first lab](https://cjimenz.github.io/CJIMENZ/start/) for a copyable prompt and a result you can check. [Open the agent guide](AGENTS.md) to try a skill, test a software approval rule or run a local chatbot check. The first example uses Python and fictional notes. It takes no API key or model download. [Browse the machine-readable catalog](catalog.json).
 
 ## Current research focus
 
