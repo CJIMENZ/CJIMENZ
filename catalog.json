@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "default": "skills-shelf",
+  "routes": [
+    {
+      "id": "skills-shelf",
+      "task": "Practice a timed storyboard or an evidence-backed brief using fictional inputs",
+      "repository": "https://github.com/CJIMENZ/skills-shelf",
+      "commit": "c1a7512d654a69b1383f083fc00bcfe89e201052",
+      "guide": "https://github.com/CJIMENZ/skills-shelf/blob/c1a7512d654a69b1383f083fc00bcfe89e201052/README.md",
+      "directory": ".",
+      "requires": [
+        "Python 3.8+"
+      ],
+      "check": "python3 tests/check_examples.py",
+      "expect": "The checker confirms skill entrypoints, local links, storyboard timing and brief evidence.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-05"
+    },
+    {
+      "id": "approvals",
+      "task": "Test how a revised specification invalidates an earlier approval",
+      "repository": "https://github.com/CJIMENZ/codezilla-workflow-core",
+      "commit": "387dbacc31ad76dd77e450e56eb7b5b364293712",
+      "guide": "https://github.com/CJIMENZ/codezilla-workflow-core/blob/387dbacc31ad76dd77e450e56eb7b5b364293712/README.md",
+      "directory": ".",
+      "requires": [
+        "Node.js 22+",
+        "npm with registry access or a warm cache"
+      ],
+      "check": "npm ci && npm run verify",
+      "expect": "TypeScript and all four test files pass, including competing runners and stale approvals.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-11"
+    },
+    {
+      "id": "mcp-site",
+      "task": "Draft a website change through MCP and check who can approve it",
+      "repository": "https://github.com/CJIMENZ/agent-first-nonprofit-starter",
+      "commit": "1793b6f21ea2e290b0ed96b20609e9da8ec4807c",
+      "guide": "https://github.com/CJIMENZ/agent-first-nonprofit-starter/blob/1793b6f21ea2e290b0ed96b20609e9da8ec4807c/README.md",
+      "directory": ".",
+      "requires": [
+        "Node.js 24+",
+        "npm with registry access or a warm cache",
+        "loopback"
+      ],
+      "check": "npm ci && npm test",
+      "expect": "Unit and integration tests pass for client scopes, page grants and revision approvals.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-10",
+      "asset_notes": "https://github.com/CJIMENZ/agent-first-nonprofit-starter/blob/1793b6f21ea2e290b0ed96b20609e9da8ec4807c/fixtures/PROVENANCE.md"
+    },
+    {
+      "id": "local-chat",
+      "task": "Test native Ollama and OpenAI-compatible streams against a local stand-in",
+      "repository": "https://github.com/CJIMENZ/ollama-local-workflows",
+      "commit": "629a0d004b2fff634bf0d0c65cdb1f21a6341e4b",
+      "guide": "https://github.com/CJIMENZ/ollama-local-workflows/blob/629a0d004b2fff634bf0d0c65cdb1f21a6341e4b/README.md",
+      "directory": ".",
+      "requires": [
+        "Python 3.10+",
+        "loopback"
+      ],
+      "check": "python3 -m unittest -v",
+      "expect": "All nine tests pass, including early fragment delivery and preserving the previous turn after a failed stream. No model or Ollama installation needed.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-11"
+    },
+    {
+      "id": "flipbook",
+      "task": "Render a narrated flipbook and check the decoded movie",
+      "repository": "https://github.com/CJIMENZ/content-factory",
+      "commit": "2414bf8be3cedeb3791eb4aa1737a7fc9a55f179",
+      "guide": "https://github.com/CJIMENZ/content-factory/blob/2414bf8be3cedeb3791eb4aa1737a7fc9a55f179/pilots/v0.1.0/bedtime-flipbook-starter/README.md",
+      "directory": "pilots/v0.1.0/bedtime-flipbook-starter",
+      "requires": [
+        "Python 3.10+",
+        "Pillow >=10,<14",
+        "FFmpeg 6.1+ and ffprobe with Flite slt, libx264 and AAC support"
+      ],
+      "check": "python3 scripts/smoke.py",
+      "expect": "The test renders in a temporary directory and verifies 288 frames, cuts at 0/96/192, narration and captions.",
+      "license": "MIT",
+      "lesson": null
+    },
+    {
+      "id": "transcript-output",
+      "task": "Check that a transcript is complete and cannot overwrite an existing file",
+      "repository": "https://github.com/CJIMENZ/cpu-transcript-recovery",
+      "commit": "b29554e2f38ff746340657da882a9eecab6488b3",
+      "guide": "https://github.com/CJIMENZ/cpu-transcript-recovery/blob/b29554e2f38ff746340657da882a9eecab6488b3/README.md",
+      "directory": ".",
+      "requires": [
+        "Python 3.12",
+        "filesystem with hard links"
+      ],
+      "check": "python3 -m unittest -v test_transcript_output",
+      "expect": "Four output tests pass without downloading a speech model. This check omits audio decoding and inference.",
+      "license": "MIT",
+      "lesson": null
+    },
+    {
+      "id": "course",
+      "task": "Find a lesson and its exercise in the public course",
+      "repository": "https://github.com/CJIMENZ/ai-coffee-shop-course",
+      "commit": "d1f1f77c3ca7d9c096b8e85d22aeb2d3df8b1e5e",
+      "guide": "https://github.com/CJIMENZ/ai-coffee-shop-course/blob/d1f1f77c3ca7d9c096b8e85d22aeb2d3df8b1e5e/public/ai-coffee-shop-course-companion.md",
+      "directory": ".",
+      "requires": [
+        "Node.js 22.6+"
+      ],
+      "check": "node --experimental-strip-types --test --test-name-pattern=\"every module\" test/course.test.mjs",
+      "expect": "The selected test verifies 14 modules with written lessons and exercises. It skips the site build and image checks.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-00"
+    },
+    {
+      "id": "engineering-skills",
+      "task": "Find engineering skills in the fork of mattpocock/skills",
+      "repository": "https://github.com/CJIMENZ/skills",
+      "commit": "6eeb81b5fcfeeb5bd531dd47ab2f9f2bbea27461",
+      "guide": "https://github.com/CJIMENZ/skills/blob/6eeb81b5fcfeeb5bd531dd47ab2f9f2bbea27461/README.md",
+      "directory": ".",
+      "requires": [
+        "Bash",
+        "find, sed and sort"
+      ],
+      "check": "bash scripts/list-skills.sh",
+      "expect": "The listing includes skills/engineering/tdd/SKILL.md. This only inventories files.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-05",
+      "upstream": "https://github.com/mattpocock/skills"
+    },
+    {
+      "id": "change-desk",
+      "task": "Trace an in-app request through a queue, Git worker and local deployment",
+      "repository": "https://github.com/CJIMENZ/CJIMENZ",
+      "commit": "e09b9ea796f439a459af513115411dc34fd04bf5",
+      "guide": "https://github.com/CJIMENZ/CJIMENZ/blob/e09b9ea796f439a459af513115411dc34fd04bf5/examples/change-desk/README.md",
+      "directory": "examples/change-desk",
+      "requires": [
+        "Python 3.10+",
+        "Git 2.28+",
+        "Linux, macOS or WSL with loopback and executable Git hooks"
+      ],
+      "check": "python3 -m unittest -v",
+      "expect": "test_offline_queue_to_live_revision passes. The preview shows Marina updates at the pushed revision and survives a rejected edit.",
+      "license": "NOASSERTION",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-06"
+    },
+    {
+      "id": "video-qc",
+      "task": "Check captions, audio and picture timing on generated test clips",
+      "repository": "https://github.com/CJIMENZ/offline-video-generation",
+      "commit": "f55bbc87014de9d2fe4d8dd76155fac756be21b7",
+      "guide": "https://github.com/CJIMENZ/offline-video-generation/blob/f55bbc87014de9d2fe4d8dd76155fac756be21b7/docs/video-qc.md",
+      "directory": ".",
+      "requires": [
+        "Python 3.9+",
+        "Recent FFmpeg and ffprobe on PATH"
+      ],
+      "check": "python3 -m unittest discover -s tests -v",
+      "expect": "The tests pass without skips, including caption overlap and missing audio. No video model needed.",
+      "license": "NOASSERTION",
+      "lesson": null
+    }
+  ]
+}
