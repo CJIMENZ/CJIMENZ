@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00.000 --> 00:04.800
+[Light instrumental music, ticking]
+One missing note changed 11:30 to 10:00.
+
+00:04.800 --> 00:08.000
+A fresh agent started with one public link,
+github.com/CJIMENZ.
+
+00:08.000 --> 00:12.000
+It found the prompt in AGENTS.md and
+the skills-shelf version in catalog.json.
+
+00:12.000 --> 00:15.700
+[Typing, chime] The sample check passed.
+python3 tests/check_examples.py
+
+00:15.700 --> 00:19.200
+Next it used the mock-daily-brief skill
+on fictional print room notes.
+
+00:19.200 --> 00:22.500
+P1 pencilled in the swatch review
+for 10:00.
+
+00:22.500 --> 00:26.400
+P2 corrected P1 and confirmed 11:30.
+The brief cites both notes.
+
+00:26.400 --> 00:29.500
+[Clock rewinds] Leave out P2.
+What can the agent still say?
+
+00:29.500 --> 00:33.600
+Only P1 remains, so the brief says
+10:00 is tentative.
+
+00:33.600 --> 00:37.400
+Nine local chat tests passed. The agent
+then tried a mock bookstore.
+
+00:37.400 --> 00:40.800
+An interrupted reply stayed out
+of the chat history.
+
+00:40.800 --> 00:44.400
+Visit github.com/CJIMENZ.
+Copy the prompt in AGENTS.md.
+
+00:44.400 --> 00:48.000
+Try AI Coffee Shop, Module 05, Skills.
+[Music fades]
