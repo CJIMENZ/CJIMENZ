@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16140f">
+  <meta name="description" content="Use a public project to give your AI agent one task and check what it returns. Hands-on examples from Christian Jimenez-Escorcia.">
+  <title>Start building with AI · CJ Jimenez-Escorcia</title>
+  <style>
+    :root { color-scheme: dark; --bg: #16140f; --panel: #201d16; --line: #484030; --ink: #f5eddd; --muted: #c9bca6; --gold: #f5c84c; --paper: #f7edda; --dark: #33281a; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+    h1, h2, h3, p, figure { margin: 0; }
+    h1, h2, .result { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.055em; }
+    h1 { max-width: 10.7em; font-size: clamp(3.1rem, 8.7vw, 6.6rem); line-height: .98; margin-block: .55rem .9rem; }
+    h1 em { color: var(--gold); font-weight: 400; }
+    h2 { font-size: clamp(2.3rem, 5.75vw, 4.15rem); line-height: 1.03; margin: .4rem 0 .65rem; }
+    h3 { font-size: 1.28rem; line-height: 1.2; letter-spacing: -.025em; }
+    a { color: var(--gold); text-underline-offset: .23em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    .wrap { width: min(1100px, calc(100% - 36px)); margin-inline: auto; }
+    .top { border-bottom: 1px solid var(--line); }
+    .top .wrap { display: flex; align-items: baseline; justify-content: space-between; gap: .35rem 1.15rem; flex-wrap: wrap; padding-block: .7rem; }
+    .brand { color: var(--ink); font-weight: 800; text-decoration: none; letter-spacing: -.03em; }
+    .brand-mark { color: var(--gold); margin-right: .4rem; }
+    nav, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.15rem; }
+    nav a { color: var(--muted); font-size: .9rem; font-weight: 620; text-decoration: none; }
+    .text-link, nav a, .brand { display: inline-flex; align-items: center; min-height: 44px; }
+    .skip { position: absolute; top: .5rem; left: .5rem; z-index: 3; transform: translateY(-150%); }
+    .skip:focus { transform: none; }
+    .hero { background: radial-gradient(ellipse at 85% 70%, #483518 0, #251e13 38%, transparent 70%); }
+    .hero .wrap { padding-block: clamp(40px, 7vw, 88px); display: grid; gap: 1.7rem; align-items: center; }
+    .kicker, .stamp { font-size: .72rem; text-transform: uppercase; letter-spacing: .13em; font-weight: 800; }
+    .kicker { color: var(--gold); }
+    .intro { color: var(--muted); max-width: 38rem; }
+    .hero .actions { margin-top: 1.3rem; }
+    .button { display: inline-flex; align-items: center; min-height: 45px; padding: .55rem .9rem; border: 1px solid transparent; border-radius: 8px; background: var(--gold); color: #211909; font: 750 .92rem/1.3 system-ui, sans-serif; text-decoration: none; text-align: center; cursor: pointer; }
+    .button:hover { background: #ffdb76; }
+    .button[hidden] { display: none; }
+    .comparison { padding: clamp(15px, 3vw, 29px); border: 1px solid #8a6b3e; border-radius: 16px; color: var(--dark); background: radial-gradient(ellipse at 100% 0%, #edd3a3, transparent 70%), var(--paper); box-shadow: 0 16px 38px #120e0870; transform: rotate(-1.3deg); }
+    .comparison figcaption { margin-bottom: .7rem; color: #674a24; }
+    .comparison dl { margin: 0; }
+    .comparison dl > div { display: grid; grid-template-columns: 1fr auto; gap: .6rem; align-items: center; padding: .5rem .1rem; border-top: 1px solid #bda882; }
+    .comparison dt { font-weight: 740; font-size: .9rem; }
+    .comparison dt span { display: block; color: #5f4c34; font-size: .8rem; font-weight: 500; }
+    .comparison dd { margin: 0; text-align: right; white-space: nowrap; }
+    .result { font-variant-numeric: lining-nums tabular-nums; font-size: clamp(1.9rem, 6.4vw, 3.45rem); line-height: 1.05; }
+    .tentative { color: #71521e; }
+    .confirmed { color: #294c37; }
+    .band { border-top: 1px solid var(--line); padding-block: clamp(37px, 6.8vw, 76px); }
+    .lab-grid { display: grid; align-items: start; gap: 14px; margin-top: 1.35rem; }
+    .panel { min-width: 0; padding: clamp(15px, 3vw, 27px); border: 1px solid var(--line); border-radius: 13px; background: var(--panel); }
+    .panel h3 { margin-bottom: .45rem; }
+    .panel p { color: var(--muted); }
+    .copy-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; }
+    .copy-head h3 { margin-bottom: 0; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: .9rem 0 0; padding: .9rem; border: 1px solid var(--line); border-radius: 8px; background: #14120e; color: #e9decb; font: .84rem/1.65 ui-monospace, 'Courier New', monospace; }
+    #copy-status { min-height: 1.2rem; margin-top: .4rem; font-size: .86rem; }
+    .steps { padding-left: 1.2rem; margin: .6rem 0 0; color: var(--muted); }
+    .steps li + li { margin-top: .55rem; }
+    .lab-links { display: grid; gap: .6rem; margin-top: 1.1rem; }
+    .lab-links .panel { display: flex; flex-direction: column; }
+    .lab-links .panel h3 { margin-top: .3rem; }
+    .lab-links .panel p:not(.kicker) { flex: 1; }
+    .lab-links .panel .kicker { color: var(--gold); }
+    .lab-links .actions { align-items: flex-start; gap: 0 .95rem; margin-top: .65rem; }
+    .help { background: var(--paper); color: var(--dark); border: 0; }
+    .help p { color: #5e4c36; }
+    .help a { color: #62400f; font-weight: 740; }
+    .help :focus-visible { outline-color: #62400f; }
+    footer { padding-block: 1rem; color: var(--muted); font-size: .86rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: .2rem 1rem; flex-wrap: wrap; }
+    footer a { color: var(--muted); }
+    [id] { scroll-margin-top: 1rem; }
+    @media (min-width: 760px) {
+      .wrap { width: min(1100px, calc(100% - 68px)); }
+      .hero .wrap { grid-template-columns: 1.15fr .9fr; gap: clamp(24px, 5.2vw, 70px); }
+      .lab-grid { grid-template-columns: 1.38fr .9fr; }
+      .lab-links { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip button" href="#main">Skip to main content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="https://github.com/CJIMENZ"><span class="brand-mark" aria-hidden="true">✳︎</span>CJ Jimenez-Escorcia</a>
+      <nav aria-label="Main navigation">
+        <a href="https://www.aicoffeeshop.dev/learn">AI Coffee Shop</a>
+        <a href="#more-labs">More labs</a>
+        <a href="https://cjimenz.github.io/ai-future/">AI Future</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap">
+        <div>
+          <p class="kicker">Start with a public lab</p>
+          <h1 id="title">Give an agent <em>one job.</em></h1>
+          <p class="intro">Turn fictional print-room notes into a short daily brief. Change which notes the agent can use and check how the answer changes.</p>
+          <div class="actions">
+            <a class="button" href="#first-lab">Try the first lab ↓</a>
+            <a class="text-link" href="https://www.aicoffeeshop.dev/learn#module-05">Read Module 05</a>
+          </div>
+        </div>
+        <figure class="comparison">
+          <figcaption class="stamp">Paper swatch review · Fictional example</figcaption>
+          <dl>
+            <div><dt>Card P1<span>Original note</span></dt><dd class="tentative"><strong class="result">10:00</strong><br>Tentative</dd></div>
+            <div><dt>Cards P1 + P2<span>Original note and correction</span></dt><dd class="confirmed"><strong class="result">11:30</strong><br>Confirmed</dd></div>
+          </dl>
+        </figure>
+      </div>
+    </section>
+    <section class="band" id="first-lab" aria-labelledby="first-title">
+      <div class="wrap">
+        <p class="kicker">First lab · Skills Shelf</p>
+        <h2 id="first-title">Write a brief you can check.</h2>
+        <p class="intro">Use Git, Python 3.8+, and a coding agent that can read files and run commands. The repository check runs locally with no model download or API key.</p>
+        <div class="lab-grid">
+          <article class="panel">
+            <div class="copy-head">
+              <h3>Prompt for your agent</h3>
+              <button class="button" id="copy" type="button" hidden>Copy prompt</button>
+            </div>
+            <pre id="prompt">In a fresh local folder, run:
+  git clone https://github.com/CJIMENZ/skills-shelf.git
+  cd skills-shelf
+  git checkout --detach c1a7512d654a69b1383f083fc00bcfe89e201052
+
+Read skills/mock-daily-brief/SKILL.md and skills/mock-daily-brief/examples/request.md. Review and run python3 tests/check_examples.py. Stop and report if the check fails.
+
+For the fixture date, write two briefs using the skill. Select only P1 for the first brief and only P1 and P2 for the second. Show each time and status, cite the supporting card IDs, and explain what the correction changed. Report the checked commit and the command output. Keep everything local.</pre>
+            <p id="copy-status" role="status"></p>
+          </article>
+          <article class="panel">
+            <h3>What to look for</h3>
+            <ol class="steps">
+              <li>The checker prints <strong>Passed: skill entrypoints, local links, storyboard timing and brief evidence.</strong></li>
+              <li>P1 alone leaves the review tentative at <strong>10:00</strong> with evidence <strong>[P1]</strong>.</li>
+              <li>P1 and P2 confirm the review at <strong>11:30</strong> with evidence <strong>[P1, P2]</strong>. The active schedule shows only 11:30.</li>
+            </ol>
+            <div class="actions">
+              <a class="text-link" href="https://github.com/CJIMENZ/skills-shelf/blob/c1a7512d654a69b1383f083fc00bcfe89e201052/skills/mock-daily-brief/examples/request.md">Read the fixture</a>
+              <a class="text-link" href="https://github.com/CJIMENZ/skills-shelf/blob/c1a7512d654a69b1383f083fc00bcfe89e201052/skills/mock-daily-brief/SKILL.md">Read the skill</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="band" id="more-labs" aria-labelledby="more-title">
+      <div class="wrap">
+        <h2 id="more-title">More labs</h2>
+        <div class="lab-links">
+          <article class="panel">
+            <p class="kicker">Module 06 · Git &amp; GitHub</p>
+            <h3>Review a Git diff</h3>
+            <p>Rename one test, review the diff, and see why a revised specification needs fresh approval.</p>
+            <div class="actions"><a class="text-link" href="https://www.aicoffeeshop.dev/learn#module-06" aria-label="Read the Module 06 lesson">Lesson</a><a class="text-link" href="https://github.com/CJIMENZ/codezilla-workflow-core/blob/387dbacc31ad76dd77e450e56eb7b5b364293712/README.md" aria-label="Open the Codezilla workflow lab repository">Repo guide</a></div>
+          </article>
+          <article class="panel">
+            <p class="kicker">Module 09 · APIs &amp; Auth</p>
+            <h3>Trace a local chat request</h3>
+            <p>Follow a streaming response through a local test server. See what happens to chat history when the response stops early.</p>
+            <div class="actions"><a class="text-link" href="https://www.aicoffeeshop.dev/learn#module-09" aria-label="Read the Module 09 lesson">Lesson</a><a class="text-link" href="https://github.com/CJIMENZ/ollama-local-workflows/blob/629a0d004b2fff634bf0d0c65cdb1f21a6341e4b/README.md" aria-label="Open the Ollama local chat lab repository">Repo guide</a></div>
+          </article>
+          <article class="panel">
+            <p class="kicker">Module 10 · MCP</p>
+            <h3>Find what an MCP tool can do</h3>
+            <p>Read the tests for a fictional nonprofit site. Find what lets an assistant draft a page and who can approve publication.</p>
+            <div class="actions"><a class="text-link" href="https://www.aicoffeeshop.dev/learn#module-10" aria-label="Read the Module 10 lesson">Lesson</a><a class="text-link" href="https://github.com/CJIMENZ/agent-first-nonprofit-starter/blob/1793b6f21ea2e290b0ed96b20609e9da8ec4807c/README.md" aria-label="Open the nonprofit MCP lab repository">Repo guide</a></div>
+          </article>
+        </div>
+        <div class="actions">
+          <a class="text-link" href="https://github.com/CJIMENZ/CJIMENZ/blob/main/AGENTS.md">Agent guide</a>
+          <a class="text-link" href="https://github.com/CJIMENZ/CJIMENZ/blob/main/catalog.json">Full lab catalog</a>
+        </div>
+      </div>
+    </section>
+    <section class="band help" aria-labelledby="help-title">
+      <div class="wrap">
+        <h2 id="help-title">Want help with your first build?</h2>
+        <p>If you have an app idea or want to try a workflow on your own team, tell me what you want to build.</p>
+        <a class="text-link" href="https://github.com/CJIMENZ/CJIMENZ#get-in-touch">Get in touch with CJ</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Christian Jimenez-Escorcia</span>
+      <span><a href="https://cjimenz.github.io/ai-future/">Watch AI Future</a> · <a href="https://www.aicoffeeshop.dev/learn">Explore AI Coffee Shop</a></span>
+    </div>
+  </footer>
+  <script>
+    const copy = document.querySelector('#copy');
+    const prompt = document.querySelector('#prompt');
+    const status = document.querySelector('#copy-status');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(prompt.textContent);
+        status.textContent = 'Prompt copied.';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(prompt);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        status.textContent = 'Prompt selected. Use your device’s Copy command.';
+      }
+    });
+  </script>
+</body>
+</html>

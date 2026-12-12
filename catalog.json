@@ -104,8 +104,8 @@
       "id": "course",
       "task": "Find a lesson and its exercise in the public course",
       "repository": "https://github.com/CJIMENZ/ai-coffee-shop-course",
-      "commit": "d1f1f77c3ca7d9c096b8e85d22aeb2d3df8b1e5e",
-      "guide": "https://github.com/CJIMENZ/ai-coffee-shop-course/blob/d1f1f77c3ca7d9c096b8e85d22aeb2d3df8b1e5e/public/ai-coffee-shop-course-companion.md",
+      "commit": "ba24da67a25b45c07a945951edca98a2b651e01e",
+      "guide": "https://github.com/CJIMENZ/ai-coffee-shop-course/blob/ba24da67a25b45c07a945951edca98a2b651e01e/public/ai-coffee-shop-course-companion.md",
       "directory": ".",
       "requires": [
         "Node.js 22.6+"

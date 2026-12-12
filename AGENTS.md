@@ -24,7 +24,7 @@ git checkout --detach c1a7512d654a69b1383f083fc00bcfe89e201052
 python3 tests/check_examples.py
 ```
 
-Look for `Passed: skill entrypoints, local links, storyboard timing and brief evidence.` The checker tests the bundled examples. For the variation, open the [print-room request](https://github.com/CJIMENZ/skills-shelf/blob/main/skills/mock-daily-brief/examples/request.md) and use the [skill](https://github.com/CJIMENZ/skills-shelf/blob/main/skills/mock-daily-brief/SKILL.md). With only P1 selected, the review time should be tentative at 10:00. Only P2 confirms the change to 11:30.
+Look for `Passed: skill entrypoints, local links, storyboard timing and brief evidence.` The checker tests the bundled examples. For the variation, open the [print-room request](https://github.com/CJIMENZ/skills-shelf/blob/c1a7512d654a69b1383f083fc00bcfe89e201052/skills/mock-daily-brief/examples/request.md) and use the [skill](https://github.com/CJIMENZ/skills-shelf/blob/c1a7512d654a69b1383f083fc00bcfe89e201052/skills/mock-daily-brief/SKILL.md). With only P1 selected, the review time should be tentative at 10:00. Only P2 confirms the change to 11:30.
 
 ## Try a software workflow
 
