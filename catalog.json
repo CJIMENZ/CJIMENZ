@@ -18,6 +18,82 @@
       "lesson": "https://www.aicoffeeshop.dev/learn#module-05"
     },
     {
+      "id": "python-recipes",
+      "task": "Find and export matching rows from a CSV using a command-line or desktop app",
+      "repository": "https://github.com/CJIMENZ/CJIMENZ",
+      "commit": "bec185fa615837d7193a85c5dc5d91ddb0ea4c5c",
+      "guide": "https://github.com/CJIMENZ/CJIMENZ/blob/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/python-recipes/README.md",
+      "directory": "examples/python-recipes",
+      "requires": [
+        "Python 3.10+"
+      ],
+      "check": "python3 -B -m unittest discover -s tests -v",
+      "expect": "The tests pass for search, CSV export, and the command line without a desktop session or Tk.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-02"
+    },
+    {
+      "id": "streamlit-recipes",
+      "task": "Run a parameterized report on local SQLite data and read the CSV result",
+      "repository": "https://github.com/CJIMENZ/CJIMENZ",
+      "commit": "bec185fa615837d7193a85c5dc5d91ddb0ea4c5c",
+      "guide": "https://github.com/CJIMENZ/CJIMENZ/blob/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/streamlit-recipes/README.md",
+      "directory": "examples/streamlit-recipes",
+      "requires": [
+        "Python 3.10+"
+      ],
+      "check": "python3 -B -m reports --report summary --area workshop",
+      "expect": "The CSV includes Workshop,3,120 from the included SQLite data. This check needs no Streamlit install or Snowflake access.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-07"
+    },
+    {
+      "id": "agent-workroom",
+      "task": "Check how a three-role workflow handles a stalled reviewer",
+      "repository": "https://github.com/CJIMENZ/CJIMENZ",
+      "commit": "bec185fa615837d7193a85c5dc5d91ddb0ea4c5c",
+      "guide": "https://github.com/CJIMENZ/CJIMENZ/blob/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/agent-workroom/README.md",
+      "directory": "examples/agent-workroom",
+      "requires": [
+        "Python 3.10+"
+      ],
+      "check": "python3 -B -m unittest -v && python3 -B workroom.py --stuck check",
+      "expect": "The tests pass. The stalled checker is attempted once and both rounds end with Hold for review.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-11"
+    },
+    {
+      "id": "retrieval-recipes",
+      "task": "Retrieve verbatim passages with line citations and check when the search abstains",
+      "repository": "https://github.com/CJIMENZ/CJIMENZ",
+      "commit": "bec185fa615837d7193a85c5dc5d91ddb0ea4c5c",
+      "guide": "https://github.com/CJIMENZ/CJIMENZ/blob/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/retrieval-recipes/README.md",
+      "directory": "examples/retrieval-recipes",
+      "requires": [
+        "Python 3.10+"
+      ],
+      "check": "python3 -B -m unittest -v && python3 -B evaluate.py",
+      "expect": "The tests pass. The evaluation finds all seven expected citations and all three expected abstentions.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-08"
+    },
+    {
+      "id": "nextjs-recipes",
+      "task": "Verify a searchable workshop website with filters and session details",
+      "repository": "https://github.com/CJIMENZ/CJIMENZ",
+      "commit": "bec185fa615837d7193a85c5dc5d91ddb0ea4c5c",
+      "guide": "https://github.com/CJIMENZ/CJIMENZ/blob/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/nextjs-recipes/README.md",
+      "directory": "examples/nextjs-recipes",
+      "requires": [
+        "Node.js 24 LTS",
+        "npm with registry access or a warm cache"
+      ],
+      "check": "npm ci && npm run verify",
+      "expect": "Type checking, workshop search tests, and the production build pass. The guide has a separate verification command for the optional MCP tool.",
+      "license": "MIT",
+      "lesson": "https://www.aicoffeeshop.dev/learn#module-12"
+    },
+    {
       "id": "approvals",
       "task": "Test how a revised specification invalidates an earlier approval",
       "repository": "https://github.com/CJIMENZ/codezilla-workflow-core",
@@ -102,16 +178,16 @@
     },
     {
       "id": "course",
-      "task": "Find a lesson and its exercise in the public course",
+      "task": "Find a lesson and its matching practice exercise in the public course",
       "repository": "https://github.com/CJIMENZ/ai-coffee-shop-course",
-      "commit": "ba24da67a25b45c07a945951edca98a2b651e01e",
-      "guide": "https://github.com/CJIMENZ/ai-coffee-shop-course/blob/ba24da67a25b45c07a945951edca98a2b651e01e/public/ai-coffee-shop-course-companion.md",
+      "commit": "d458c3c5dd9031c834dffbcb0f8be0c258131413",
+      "guide": "https://github.com/CJIMENZ/ai-coffee-shop-course/blob/d458c3c5dd9031c834dffbcb0f8be0c258131413/labs.md",
       "directory": ".",
       "requires": [
         "Node.js 22.6+"
       ],
-      "check": "node --experimental-strip-types --test --test-name-pattern=\"every module\" test/course.test.mjs",
-      "expect": "The selected test verifies 14 modules with written lessons and exercises. It skips the site build and image checks.",
+      "check": "node --experimental-strip-types --test --test-name-pattern='GitHub exercise guide' test/course.test.mjs",
+      "expect": "The selected test verifies that the GitHub guide matches the course exercises and has a stable anchor for each of its 14 modules.",
       "license": "MIT",
       "lesson": "https://www.aicoffeeshop.dev/learn#module-00"
     },

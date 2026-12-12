@@ -2,6 +2,12 @@
 
 **Staff Engineer at Liberty Energy · Co-founder of Accelerated Innovations · Nonprofit board member · Denver**
 
+## Build with AI
+
+- **Try a free lab.** Copy a prompt, give an agent a few fictional notes, and check what it writes. The first lab uses Python and runs without an API key or a model download. [Start the first lab](https://cjimenz.github.io/CJIMENZ/start/)
+- **Get private coaching.** Work with me on your AI setup, a workflow you repeat, or an app idea. Sessions are $100/hour, remote or in your home by arrangement. [Explore coaching](https://cjimenz.github.io/CJIMENZ/work-with-me/?from=profile#coaching)
+- **Commission a build.** We agree on the scope, development fee, and cap on metered provider costs up front. You get the source code, setup instructions, and tests in a repository you control. [Discuss a custom build](https://cjimenz.github.io/CJIMENZ/work-with-me/?from=profile#repository)
+
 Using AI every day has helped me do things I used to think were out of reach. I built a team of agents that dreams up fantasy worlds for my kids’ [bedtime stories](https://cjimenz.github.io/bedtime-story-studio/), co-founded **Accelerated Innovations**, and started teaching engineering teams how to use AI on software they ship. I’m still the friend people call with an app idea. My favorite part is handing over the keyboard and seeing what they build.
 
 In Denver, I give back through [Denver Energy Network](https://www.denverenergynetwork.com/). I serve on the board and build the tools our volunteers use to put on events, stay in touch with members, and bring the local energy community together.
@@ -10,7 +16,15 @@ AI is also what I tinker with for fun. Erik Nelson asked me to coffee because he
 
 ## Build with my public examples
 
-[Try the first lab](https://cjimenz.github.io/CJIMENZ/start/) for a copyable prompt and a result you can check. [Open the agent guide](AGENTS.md) to try a skill, test a software approval rule or run a local chatbot check. The first example uses Python and fictional notes. It takes no API key or model download. [Browse the machine-readable catalog](catalog.json).
+Pick a small project, run its check, and give a coding agent one change to make. Each of these five projects uses fictional data and comes with an MIT license and a copyable prompt.
+
+- Search, filter, and export a CSV from the command line or a desktop window. [Python recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/python-recipes)
+- Run a report against a local SQLite database and download the result. [Streamlit recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/streamlit-recipes)
+- Check how a stalled reviewer affects the outcome of a three-role workflow. [Agent Workroom](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/agent-workroom)
+- Find a passage and verify its citation, or check that the tool abstains when a match is missing. [Offline retrieval recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/retrieval-recipes)
+- Build a workshop catalog and give a local agent the same search through an optional MCP tool. [Next.js recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/nextjs-recipes)
+
+Find the check and course lesson that fit your task. [Download a single project](https://cjimenz.github.io/CJIMENZ/kits/) · [All 14 AI Coffee Shop labs](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md) · [Agent guide](https://github.com/CJIMENZ/CJIMENZ/blob/main/AGENTS.md) · [Machine-readable catalog](https://github.com/CJIMENZ/CJIMENZ/blob/main/catalog.json)
 
 ## Current research focus
 
@@ -77,4 +91,4 @@ For my wife's birthday this year, I turned our family photo album into a page ab
 
 ## Get in touch
 
-Have an app idea or a team that wants to build with AI? Email me at [christian.jimenez0408@gmail.com](mailto:christian.jimenez0408@gmail.com).
+Have an app idea or a team that wants to build with AI? [Work with me](https://cjimenz.github.io/CJIMENZ/work-with-me/?from=profile) or [email me](mailto:christian.jimenez0408@gmail.com).
