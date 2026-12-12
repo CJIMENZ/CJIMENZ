@@ -2,6 +2,29 @@
 
 **Staff Engineer at Liberty Energy · Co-founder of Accelerated Innovations · Nonprofit board member · Denver**
 
+## Find a kit for your task
+
+- **Search notes offline and cite the source file and lines.** [Offline retrieval](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/retrieval-recipes)
+- **Search a CSV and export matching rows.** [Python recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/python-recipes)
+- **Run a local SQL report and download the result.** [Streamlit recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/streamlit-recipes)
+- **See how a workflow handles a stalled agent.** [Agent Workroom](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/agent-workroom)
+- **Build a Next.js app with an optional MCP search tool.** [Next.js recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/nextjs-recipes)
+
+The five kits use fictional data and come with MIT licenses. [Download one kit](https://cjimenz.github.io/CJIMENZ/kits/) · [All 14 AI Coffee Shop labs](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md) · [Agent guide](https://github.com/CJIMENZ/CJIMENZ/blob/main/AGENTS.md) · [Catalog](https://github.com/CJIMENZ/CJIMENZ/blob/main/catalog.json)
+
+**Give this to your coding agent**
+
+```text
+My task is [describe what you want to do]. Read these two files.
+https://raw.githubusercontent.com/CJIMENZ/CJIMENZ/main/catalog.json
+https://raw.githubusercontent.com/CJIMENZ/CJIMENZ/main/AGENTS.md
+
+Choose the catalog entry that matches my task. Use the existing kit before
+writing code. Read its guide, check out its pinned commit, and run its check
+from the listed directory. Vary one sample input and show what changed.
+Report the kit, commit, command, and actual result.
+```
+
 ## Build with AI
 
 - **Try a free lab.** Copy a prompt, give an agent a few fictional notes, and check what it writes. The first lab uses Python and runs without an API key or a model download. [Start the first lab](https://cjimenz.github.io/CJIMENZ/start/)
@@ -13,18 +36,6 @@ Using AI every day has helped me do things I used to think were out of reach. I 
 In Denver, I give back through [Denver Energy Network](https://www.denverenergynetwork.com/). I serve on the board and build the tools our volunteers use to put on events, stay in touch with members, and bring the local energy community together.
 
 AI is also what I tinker with for fun. Erik Nelson asked me to coffee because he wanted help building an app. I ended up teaching him how to build it himself. That conversation became [AI Coffee Shop](https://aicoffeeshop.dev), a 14-module course that takes you from your first useful prompt to building with Git, APIs, authentication, and agents.
-
-## Build with my public examples
-
-Pick a small project, run its check, and give a coding agent one change to make. Each of these five projects uses fictional data and comes with an MIT license and a copyable prompt.
-
-- Search, filter, and export a CSV from the command line or a desktop window. [Python recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/python-recipes)
-- Run a report against a local SQLite database and download the result. [Streamlit recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/streamlit-recipes)
-- Check how a stalled reviewer affects the outcome of a three-role workflow. [Agent Workroom](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/agent-workroom)
-- Find a passage and verify its citation, or check that the tool abstains when a match is missing. [Offline retrieval recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/retrieval-recipes)
-- Build a workshop catalog and give a local agent the same search through an optional MCP tool. [Next.js recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/nextjs-recipes)
-
-Find the check and course lesson that fit your task. [Download a single project](https://cjimenz.github.io/CJIMENZ/kits/) · [All 14 AI Coffee Shop labs](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md) · [Agent guide](https://github.com/CJIMENZ/CJIMENZ/blob/main/AGENTS.md) · [Machine-readable catalog](https://github.com/CJIMENZ/CJIMENZ/blob/main/catalog.json)
 
 ## Current research focus
 

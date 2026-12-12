@@ -1,32 +1,32 @@
 # Build with a public example
 
-Choose one task. Each entry in [catalog.json](catalog.json) gives you a tested commit, the tools you need, one check to run and the result to look for.
+Match the task to a kit before writing code. Use [the catalog](https://github.com/CJIMENZ/CJIMENZ/blob/main/catalog.json) to find the pinned commit, prerequisites, and check for the kit you choose.
 
-Start with a copyable prompt and a result you can check, or follow the starter project that fits your goal. [First lab](https://cjimenz.github.io/CJIMENZ/start/)
+## Find a kit for your task
 
-## Choose a starter project
-
-| I want to… | Start here | Related lesson |
+| Task | Catalog entry | Related lesson |
 | --- | --- | --- |
-| Search a CSV and export matching rows | [Python recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/python-recipes) | [02 Set up your toolkit](https://www.aicoffeeshop.dev/learn#module-02) |
-| Filter and download a report from local SQL | [Streamlit recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/streamlit-recipes) | [07 Connect to your data](https://www.aicoffeeshop.dev/learn#module-07) |
-| Keep a stalled reviewer from blocking a workflow | [Agent Workroom](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/agent-workroom) | [11 Bots and agents](https://www.aicoffeeshop.dev/learn#module-11) |
-| Quote a passage with a citation and handle missing answers | [Offline retrieval recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/retrieval-recipes) | [08 Talk to your data](https://www.aicoffeeshop.dev/learn#module-08) |
-| Build a searchable catalog with an optional tool for agents | [Next.js recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/nextjs-recipes) | [12 Ship a web app](https://www.aicoffeeshop.dev/learn#module-12) · [10 MCP](https://www.aicoffeeshop.dev/learn#module-10) |
+| Search local notes or text files offline, quote a passage, and cite its file and lines | [`retrieval-recipes`](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/retrieval-recipes) | [08 Talk to your data](https://www.aicoffeeshop.dev/learn#module-08) |
+| Search a CSV and export matching rows | [`python-recipes`](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/python-recipes) | [02 Set up your toolkit](https://www.aicoffeeshop.dev/learn#module-02) |
+| Filter a local SQL report and download the result | [`streamlit-recipes`](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/streamlit-recipes) | [07 Connect to your data](https://www.aicoffeeshop.dev/learn#module-07) |
+| See how a workflow handles a stalled agent | [`agent-workroom`](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/agent-workroom) | [11 Bots and agents](https://www.aicoffeeshop.dev/learn#module-11) |
+| Build a Next.js catalog with an optional MCP search tool | [`nextjs-recipes`](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/nextjs-recipes) | [12 Ship a web app](https://www.aicoffeeshop.dev/learn#module-12) · [10 MCP](https://www.aicoffeeshop.dev/learn#module-10) |
 
 Each project runs from its own directory, uses fictional data, and includes an MIT license and a copyable prompt. Use the local example for the catalog check and follow the project guide for optional integrations.
 
-Get a project on its own or find a hands-on exercise for any course module. [Download a single project](https://cjimenz.github.io/CJIMENZ/kits/) · [All 14 AI Coffee Shop labs](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md)
+Download a kit or follow a guided exercise. [Download one kit](https://cjimenz.github.io/CJIMENZ/kits/) · [First lab](https://cjimenz.github.io/CJIMENZ/start/) · [All 14 AI Coffee Shop labs](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md)
 
 ## Give this to your agent
 
 ```text
-Read https://github.com/CJIMENZ/CJIMENZ/blob/main/AGENTS.md and its catalog.json.
-Use only public files. Start with skills-shelf in a fresh folder at the listed
-commit. Review and run its check. Then use mock-daily-brief with only card P1
-from the bundled request. Show the new brief and explain what changed when P2
-was left out. Report the commit, command and observed result. Keep everything
-local. Stop if a prerequisite is missing or the check fails.
+My task is [describe what you want to do]. Read these two files.
+https://raw.githubusercontent.com/CJIMENZ/CJIMENZ/main/catalog.json
+https://raw.githubusercontent.com/CJIMENZ/CJIMENZ/main/AGENTS.md
+
+Choose the catalog entry that matches my task. Use the existing kit before
+writing code. Read its guide, check out its pinned commit, and run its check
+from the listed directory. Vary one sample input and show what changed.
+Report the kit, commit, command, and actual result.
 ```
 
 ## Try it yourself
@@ -72,7 +72,7 @@ Neither repository below lists a license at the pinned commit. The catalog marks
 
 ## How to use the catalog
 
-1. Match the goal to one `task`. If no goal is specified, use `default`. For software delivery, start with `approvals`. Each example runs independently.
+1. Match the goal to one `task`. For offline notes search and citations, use `retrieval-recipes`. For a software approval workflow, use `approvals`. Use `default` when no goal is specified. Each example runs independently.
 2. Clone the selected `repository` into a fresh folder and check out its `commit` detached. Keep this guide open when switching revisions. Read the linked `guide` and check `requires` before executing anything.
 3. From the checkout root, enter `directory` (`.` means the root). Review `check` and run it in a POSIX shell. Use the included fixtures. Avoid live services, personal data, global installs and external pushes.
 4. Compare the output with `expect`. Return the commit, command, result and any skipped checks. If blocked, name the missing requirement. A passing check covers only the behavior described in that entry.
