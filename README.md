@@ -4,11 +4,11 @@
 
 ## Find a kit for your task
 
-- **Search notes offline and cite the source file and lines.** [Offline retrieval](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/retrieval-recipes)
-- **Search a CSV and export matching rows.** [Python recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/python-recipes)
-- **Run a local SQL report and download the result.** [Streamlit recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/streamlit-recipes)
-- **See how a workflow handles a stalled agent.** [Agent Workroom](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/agent-workroom)
-- **Build a Next.js app with an optional MCP search tool.** [Next.js recipes](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/nextjs-recipes)
+- **Search notes offline and cite the source file and lines.** [Offline retrieval](https://github.com/CJIMENZ/retrieval-recipes)
+- **Search a CSV and export matching rows.** [Python recipes](https://github.com/CJIMENZ/python-recipes)
+- **Run a local SQL report and download the result.** [Streamlit recipes](https://github.com/CJIMENZ/streamlit-recipes)
+- **See how a workflow handles a stalled agent.** [Agent Workroom](https://github.com/CJIMENZ/agent-workroom)
+- **Build a Next.js app with an optional MCP search tool.** [Next.js recipes](https://github.com/CJIMENZ/nextjs-recipes)
 
 The five kits use fictional data and come with MIT licenses. [Download one kit](https://cjimenz.github.io/CJIMENZ/kits/) · [All 14 AI Coffee Shop labs](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md) · [Agent guide](https://github.com/CJIMENZ/CJIMENZ/blob/main/AGENTS.md) · [Catalog](https://github.com/CJIMENZ/CJIMENZ/blob/main/catalog.json)
 

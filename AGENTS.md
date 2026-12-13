@@ -6,11 +6,11 @@ Match the task to a kit before writing code. Use [the catalog](https://github.co
 
 | Task | Catalog entry | Related lesson |
 | --- | --- | --- |
-| Search local notes or text files offline, quote a passage, and cite its file and lines | [`retrieval-recipes`](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/retrieval-recipes) | [08 Talk to your data](https://www.aicoffeeshop.dev/learn#module-08) |
-| Search a CSV and export matching rows | [`python-recipes`](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/python-recipes) | [02 Set up your toolkit](https://www.aicoffeeshop.dev/learn#module-02) |
-| Filter a local SQL report and download the result | [`streamlit-recipes`](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/streamlit-recipes) | [07 Connect to your data](https://www.aicoffeeshop.dev/learn#module-07) |
-| See how a workflow handles a stalled agent | [`agent-workroom`](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/agent-workroom) | [11 Bots and agents](https://www.aicoffeeshop.dev/learn#module-11) |
-| Build a Next.js catalog with an optional MCP search tool | [`nextjs-recipes`](https://github.com/CJIMENZ/CJIMENZ/tree/bec185fa615837d7193a85c5dc5d91ddb0ea4c5c/examples/nextjs-recipes) | [12 Ship a web app](https://www.aicoffeeshop.dev/learn#module-12) · [10 MCP](https://www.aicoffeeshop.dev/learn#module-10) |
+| Search local notes or text files offline, quote a passage, and cite its file and lines | [`retrieval-recipes`](https://github.com/CJIMENZ/retrieval-recipes/tree/206cdc948eb738201c19635d701ed2f25f4daad6) | [08 Talk to your data](https://www.aicoffeeshop.dev/learn#module-08) |
+| Search a CSV and export matching rows | [`python-recipes`](https://github.com/CJIMENZ/python-recipes/tree/1e582dc13a37299af10d682310303a4b8488b43a) | [02 Set up your toolkit](https://www.aicoffeeshop.dev/learn#module-02) |
+| Filter a local SQL report and download the result | [`streamlit-recipes`](https://github.com/CJIMENZ/streamlit-recipes/tree/148fb32194f096d68dd9ddaeb5ca272db81a24ff) | [07 Connect to your data](https://www.aicoffeeshop.dev/learn#module-07) |
+| See how a workflow handles a stalled agent | [`agent-workroom`](https://github.com/CJIMENZ/agent-workroom/tree/eb7dff30beea2189d247d670fe683a4ebad881e1) | [11 Bots and agents](https://www.aicoffeeshop.dev/learn#module-11) |
+| Build a Next.js catalog with an optional MCP search tool | [`nextjs-recipes`](https://github.com/CJIMENZ/nextjs-recipes/tree/9958ea58c3ddc568837874c56389247b8866f7d0) | [12 Ship a web app](https://www.aicoffeeshop.dev/learn#module-12) · [10 MCP](https://www.aicoffeeshop.dev/learn#module-10) |
 
 Each project runs from its own directory, uses fictional data, and includes an MIT license and a copyable prompt. Use the local example for the catalog check and follow the project guide for optional integrations.
 
