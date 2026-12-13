@@ -73,8 +73,28 @@ Neither repository below lists a license at the pinned commit. The catalog marks
 ## How to use the catalog
 
 1. Match the goal to one `task`. For offline notes search and citations, use `retrieval-recipes`. For a software approval workflow, use `approvals`. Use `default` when no goal is specified. Each example runs independently.
-2. Clone the selected `repository` into a fresh folder and check out its `commit` detached. Keep this guide open when switching revisions. Read the linked `guide` and check `requires` before executing anything.
+2. Clone the selected `repository` into a fresh folder with `git clone` (omit `--depth`) so Git has the branch history. Check out the catalog's `commit` detached and verify `HEAD` matches the full SHA. Keep this guide open when switching revisions. Read the linked `guide` and check `requires` before running the kit.
 3. From the checkout root, enter `directory` (`.` means the root). Review `check` and run it in a POSIX shell. Use the included fixtures. Avoid live services, personal data, global installs and external pushes.
 4. Compare the output with `expect`. Return the commit, command, result and any skipped checks. If blocked, name the missing requirement. A passing check covers only the behavior described in that entry.
+
+If you started with a shallow clone and Git can't find the pinned commit, set `commit` to the full SHA from the catalog. From inside the clone, fetch that commit directly, then check it out and verify it.
+
+```sh
+git fetch --depth 1 origin "$commit" &&
+git checkout --detach "$commit" &&
+test "$(git rev-parse HEAD)" = "$commit"
+```
+
+For example, clone the offline notes kit and verify its pin before running the bundled checks with Python 3.10 or later.
+
+```sh
+commit=206cdc948eb738201c19635d701ed2f25f4daad6
+git clone https://github.com/CJIMENZ/retrieval-recipes.git &&
+cd retrieval-recipes &&
+git checkout --detach "$commit" &&
+test "$(git rev-parse HEAD)" = "$commit" &&
+python3 -B -m unittest -v &&
+python3 -B evaluate.py
+```
 
 For hands-on help, I offer private coaching at $100/hour, remotely or in your home by arrangement. Custom builds include a scoped development fee, a cap on metered provider costs, and delivery in a repository you control. [Coaching and custom builds](https://cjimenz.github.io/CJIMENZ/work-with-me/?from=profile)
