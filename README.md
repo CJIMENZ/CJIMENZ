@@ -9,6 +9,7 @@
 | You want to | Go to |
 |---|---|
 | Learn to build with AI, free | [AI Coffee Shop](https://www.aicoffeeshop.dev/) |
+| See a real site I built and run for a nonprofit’s events | [Denver Energy Network](https://www.denverenergynetwork.com/) |
 | Watch | [YouTube](https://www.youtube.com/@aicoffeeshopdev): lessons, AI Future films and office comedy |
 | Copy code that runs | [Starter kits](https://cjimenz.github.io/CJIMENZ/kits/) |
 | Put on something calm for a small child | [Bedtime stories](https://cjimenz.github.io/bedtime-story-studio/) and [Little Lessons](https://cjimenz.github.io/little-lessons-studio/) |
