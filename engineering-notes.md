@@ -30,6 +30,6 @@ Gmail is part of the application in both directions. The campaign scheduler send
 
 ## Denver Petroleum Club · Operating a site through MCP
 
-I built a white-label Next.js site for the club and gave it a Model Context Protocol (MCP) server for the work that happens after the layout is in place. An organizer can ask a connected assistant to create an event, attach a sponsor, and draft an invitation for a mailing group. Each step uses a named operation on the club’s records. The invitation is saved as a draft for review. [Explore the Denver Petroleum Club build](https://denver-petroleum-club.vercel.app/)
+I built a white-label Next.js site for the club and gave it a Model Context Protocol (MCP) server for the work that happens after the layout is in place. An organizer can ask a connected assistant to create an event, attach a sponsor, and draft an invitation for a mailing group. Each step uses a named operation on the club’s records. The invitation is saved as a draft for review.
 
 The same interface can register an attendee, update a membership, or revise approved wording on a public page while preserving its layout and payment links. That’s the part I’d reuse on another site. The site defines the actions its business supports, and the assistant can call them directly. For a storefront, one such action might be submitting an order. For the club, it’s running an event from the first listing to the attendee list.
