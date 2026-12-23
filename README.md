@@ -1,6 +1,18 @@
+[![AI Coffee Shop, with Christian Jimenez. Never start from scratch again.](https://raw.githubusercontent.com/CJIMENZ/CJIMENZ/main/docs/cards/profile-header.png)](https://www.aicoffeeshop.dev/)
+
 # Christian Jimenez-Escorcia
 
 **Staff Engineer at Liberty Energy · Co-founder of Accelerated Innovations · Nonprofit board member · Denver**
+
+## Where to go
+
+| You want to | Go to |
+|---|---|
+| Learn to build with AI, free | [AI Coffee Shop](https://www.aicoffeeshop.dev/) |
+| Watch | [YouTube](https://www.youtube.com/@aicoffeeshopdev): lessons, AI Future films and office comedy |
+| Copy code that runs | [Starter kits](https://cjimenz.github.io/CJIMENZ/kits/) |
+| Put on something calm for a small child | [Bedtime stories](https://cjimenz.github.io/bedtime-story-studio/) and [Little Lessons](https://cjimenz.github.io/little-lessons-studio/) |
+| Work with me | [What I offer](https://www.aicoffeeshop.dev/work.html) |
 
 ## Find a kit for your task
 
@@ -28,14 +40,14 @@ Report the kit, commit, command, and actual result.
 ## Build with AI
 
 - **Try a free lab.** Copy a prompt, give an agent a few fictional notes, and check what it writes. The first lab uses Python and runs without an API key or a model download. [Start the first lab](https://cjimenz.github.io/CJIMENZ/start/)
-- **Get private coaching.** Work with me on your AI setup, a workflow you repeat, or an app idea. Sessions are $100/hour, remote or in your home by arrangement. [Explore coaching](https://cjimenz.github.io/CJIMENZ/work-with-me/?from=profile#coaching)
-- **Commission a build.** We agree on the scope, development fee, and cap on metered provider costs up front. You get the source code, setup instructions, and tests in a repository you control. [Discuss a custom build](https://cjimenz.github.io/CJIMENZ/work-with-me/?from=profile#repository)
+- **Get private coaching.** Work with me on your AI setup, a workflow you repeat, or an app idea. [Explore coaching](https://www.aicoffeeshop.dev/work.html)
+- **Commission a build.** We agree on the scope, development fee, and cap on metered provider costs up front. You get the source code, setup instructions, and tests in a repository you control. [Discuss a custom build](https://www.aicoffeeshop.dev/work.html)
 
 Using AI every day has helped me do things I used to think were out of reach. I built a team of agents that dreams up fantasy worlds for my kids’ [bedtime stories](https://cjimenz.github.io/bedtime-story-studio/), co-founded **Accelerated Innovations**, and started teaching engineering teams how to use AI on software they ship. I’m still the friend people call with an app idea. My favorite part is handing over the keyboard and seeing what they build.
 
 In Denver, I give back through [Denver Energy Network](https://www.denverenergynetwork.com/). I serve on the board and build the tools our volunteers use to put on events, stay in touch with members, and bring the local energy community together.
 
-AI is also what I tinker with for fun. Erik Nelson asked me to coffee because he wanted help building an app. I ended up teaching him how to build it himself. That conversation became [AI Coffee Shop](https://aicoffeeshop.dev), a 14-module course that takes you from your first useful prompt to building with Git, APIs, authentication, and agents.
+AI is also what I tinker with for fun. Erik Nelson asked me to coffee because he wanted help building an app. I ended up teaching him how to build it himself. That conversation became [AI Coffee Shop](https://aicoffeeshop.dev), a free course that takes you from your first useful prompt to a project of your own.
 
 ## Current research focus
 
@@ -44,9 +56,9 @@ AI is also what I tinker with for fun. Erik Nelson asked me to coffee because he
 ## Video series
 
 - **Mateo’s Bedtime Stories** · [Project](https://github.com/CJIMENZ/bedtime-story-studio) · [Watch site](https://cjimenz.github.io/bedtime-story-studio/) · [YouTube](https://www.youtube.com/playlist?list=PLHd-1FKKZ91M)
-- **Little Lessons** · [Project](https://github.com/CJIMENZ/little-lessons-studio) · [Watch site](https://cjimenz.github.io/little-lessons-studio/)
+- **Little Lessons** · [Project](https://github.com/CJIMENZ/little-lessons-studio) · [Watch site](https://cjimenz.github.io/little-lessons-studio/) · [YouTube](https://www.youtube.com/playlist?list=PLaBfuGuPem0k)
 - **AI Future** · [Project](https://github.com/CJIMENZ/ai-future) · [Watch site](https://cjimenz.github.io/ai-future/) · [YouTube](https://www.youtube.com/playlist?list=PLHmSC3AE80jg)
-- **AI Coffee Shop** · [Project](https://github.com/CJIMENZ/ai-coffee-shop-course) · [Official course site](https://www.aicoffeeshop.dev/learn) · [YouTube · Start Here (2026 Edition)](https://www.youtube.com/playlist?list=PLN2L6NfMTYRQ)
+- **AI Coffee Shop** · [Project](https://github.com/CJIMENZ/ai-coffee-shop-course) · [Official course site](https://www.aicoffeeshop.dev/) · [YouTube · Start Here (2026 Edition)](https://www.youtube.com/playlist?list=PLN2L6NfMTYRQ)
 
 **Latest in AI Future: Calcifer Canvas — Build Your World** · Create an app from an idea, arrange it alongside the tools you use every day, and make a world of your own. [Watch the 2:24 film](https://cjimenz.github.io/CJIMENZ/calcifer-canvas/) · [YouTube](https://www.youtube.com/shorts/h9Aj5YYGp2s) · [Read the illustrated build story](https://cjimenz.github.io/CJIMENZ/calcifer-canvas/build-story/)
 
@@ -102,4 +114,4 @@ For my wife's birthday this year, I turned our family photo album into a page ab
 
 ## Get in touch
 
-Have an app idea or a team that wants to build with AI? [Work with me](https://cjimenz.github.io/CJIMENZ/work-with-me/?from=profile) or [email me](mailto:christian.jimenez0408@gmail.com).
+Have an app idea or a team that wants to build with AI? [Work with me](https://www.aicoffeeshop.dev/work.html) or [email me](mailto:christian.jimenez0408@gmail.com).
