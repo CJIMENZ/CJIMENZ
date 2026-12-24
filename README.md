@@ -59,7 +59,7 @@ AI is also what I tinker with for fun. Erik Nelson asked me to coffee because he
 - **Mateo’s Bedtime Stories** · [Project](https://github.com/CJIMENZ/bedtime-story-studio) · [Watch site](https://cjimenz.github.io/bedtime-story-studio/) · [YouTube](https://www.youtube.com/playlist?list=PLHd-1FKKZ91M)
 - **Little Lessons** · [Project](https://github.com/CJIMENZ/little-lessons-studio) · [Watch site](https://cjimenz.github.io/little-lessons-studio/) · [YouTube](https://www.youtube.com/playlist?list=PLaBfuGuPem0k)
 - **AI Future** · [Project](https://github.com/CJIMENZ/ai-future) · [Watch site](https://cjimenz.github.io/ai-future/) · [YouTube](https://www.youtube.com/playlist?list=PLHmSC3AE80jg)
-- **AI Coffee Shop** · [Project](https://github.com/CJIMENZ/ai-coffee-shop-course) · [Official course site](https://www.aicoffeeshop.dev/) · [YouTube · Start Here (2026 Edition)](https://www.youtube.com/playlist?list=PLN2L6NfMTYRQ)
+- **AI Coffee Shop** · [Project](https://github.com/CJIMENZ/ai-coffee-shop-course) · [Official course site](https://www.aicoffeeshop.dev/) · New lesson videos are being made
 
 **Latest in AI Future: Calcifer Canvas — Build Your World** · Create an app from an idea, arrange it alongside the tools you use every day, and make a world of your own. [Watch the 2:24 film](https://cjimenz.github.io/CJIMENZ/calcifer-canvas/) · [YouTube](https://www.youtube.com/shorts/h9Aj5YYGp2s) · [Read the illustrated build story](https://cjimenz.github.io/CJIMENZ/calcifer-canvas/build-story/)
 
